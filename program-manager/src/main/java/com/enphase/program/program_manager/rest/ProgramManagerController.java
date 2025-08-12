@@ -21,4 +21,10 @@ public class ProgramManagerController {
     public ProgramManagerDTO getById(@PathVariable Long id){
        return programMangerService.getProgramById(id);
     }
+
+    @DeleteMapping("/{id}")
+    public void deleteById(@PathVariable Long id){
+        programMangerService.deleteProgram(id);
+
+    }
 }
